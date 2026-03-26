@@ -1,0 +1,14 @@
+cd project
+
+
+npm install
+
+
+npm run dev
+
+node server.js
+
+npm start
+
+./setup_and_run.bat
+
